@@ -1,0 +1,588 @@
+# Yahiz Global — Çok Sayfalı Şirket Sitesi
+
+Bu proje GitHub Pages uyumludur.
+
+---
+
+# DOSYA YAPISI
+
+```txt
+YahizGlobal/
+│
+├── index.html
+├── about.html
+├── services.html
+├── projects.html
+├── contact.html
+├── style.css
+├── script.js
+└── README.txt
+```
+
+---
+
+# index.html
+
+```html
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yahiz Global</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="loader">
+  <h1>Yahiz Global</h1>
+</div>
+
+<header>
+  <nav>
+    <div class="logo">Yahiz Global</div>
+    <ul>
+      <li><a href="index.html">Ana Sayfa</a></li>
+      <li><a href="about.html">Hakkımızda</a></li>
+      <li><a href="services.html">Hizmetler</a></li>
+      <li><a href="projects.html">Projeler</a></li>
+      <li><a href="contact.html">İletişim</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="overlay"></div>
+  <div class="hero-content">
+    <h1>Okyanusların Gücünü Dünyaya Taşıyoruz</h1>
+    <p>Premium balık alım satım çözümleri.</p>
+    <a href="services.html" class="btn">Hizmetleri İncele</a>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="card">
+    <h2>250+</h2>
+    <p>Mutlu Müşteri</p>
+  </div>
+
+  <div class="card">
+    <h2>40+</h2>
+    <p>Ülkeye Teslimat</p>
+  </div>
+
+  <div class="card">
+    <h2>10 Yıl</h2>
+    <p>Tecrübe</p>
+  </div>
+</section>
+
+<section class="services-preview">
+  <h2>Hizmetlerimiz</h2>
+
+  <div class="grid">
+    <div class="service-box">
+      <h3>Toptan Balık Satışı</h3>
+      <p>Yüksek kalite ürünler.</p>
+    </div>
+
+    <div class="service-box">
+      <h3>Uluslararası Ticaret</h3>
+      <p>Dünya çapında sevkiyat.</p>
+    </div>
+
+    <div class="service-box">
+      <h3>Soğuk Zincir Lojistik</h3>
+      <p>Profesyonel taşıma çözümleri.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Yahiz Global - Tüm Hakları Saklıdır.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+```
+
+---
+
+# about.html
+
+```html
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hakkımızda</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="logo">Yahiz Global</div>
+    <ul>
+      <li><a href="index.html">Ana Sayfa</a></li>
+      <li><a href="about.html">Hakkımızda</a></li>
+      <li><a href="services.html">Hizmetler</a></li>
+      <li><a href="projects.html">Projeler</a></li>
+      <li><a href="contact.html">İletişim</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="page-hero">
+  <h1>Hakkımızda</h1>
+</section>
+
+<section class="content">
+  <p>
+    Yahiz Global, premium deniz ürünleri ticareti alanında faaliyet gösteren modern bir şirkettir.
+    Kaliteli ürünler, güvenilir lojistik ve profesyonel hizmet anlayışı ile dünya çapında hizmet vermektedir.
+  </p>
+
+  <p>
+    Şirketimiz sürdürülebilir balıkçılık ve yüksek kalite standartlarını ön planda tutmaktadır.
+  </p>
+</section>
+
+<footer>
+  <p>© 2026 Yahiz Global</p>
+</footer>
+
+</body>
+</html>
+```
+
+---
+
+# services.html
+
+```html
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hizmetler</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="logo">Yahiz Global</div>
+    <ul>
+      <li><a href="index.html">Ana Sayfa</a></li>
+      <li><a href="about.html">Hakkımızda</a></li>
+      <li><a href="services.html">Hizmetler</a></li>
+      <li><a href="projects.html">Projeler</a></li>
+      <li><a href="contact.html">İletişim</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="page-hero">
+  <h1>Hizmetlerimiz</h1>
+</section>
+
+<section class="grid big-grid">
+
+  <div class="service-box">
+    <h3>Balık İhracatı</h3>
+    <p>Uluslararası kaliteli sevkiyat.</p>
+  </div>
+
+  <div class="service-box">
+    <h3>Soğuk Depolama</h3>
+    <p>Modern saklama sistemleri.</p>
+  </div>
+
+  <div class="service-box">
+    <h3>Premium Deniz Ürünleri</h3>
+    <p>Taze ve kaliteli ürünler.</p>
+  </div>
+
+  <div class="service-box">
+    <h3>Kurumsal Satış</h3>
+    <p>Restoran ve işletmelere özel çözümler.</p>
+  </div>
+
+</section>
+
+<footer>
+  <p>© 2026 Yahiz Global</p>
+</footer>
+
+</body>
+</html>
+```
+
+---
+
+# projects.html
+
+```html
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projeler</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="logo">Yahiz Global</div>
+    <ul>
+      <li><a href="index.html">Ana Sayfa</a></li>
+      <li><a href="about.html">Hakkımızda</a></li>
+      <li><a href="services.html">Hizmetler</a></li>
+      <li><a href="projects.html">Projeler</a></li>
+      <li><a href="contact.html">İletişim</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="page-hero">
+  <h1>Projelerimiz</h1>
+</section>
+
+<section class="grid">
+
+  <div class="project-card">
+    <h3>Atlantik İhracat Projesi</h3>
+    <p>Avrupa geneline premium ürün sevkiyatı.</p>
+  </div>
+
+  <div class="project-card">
+    <h3>Blue Ocean Logistics</h3>
+    <p>Soğuk zincir teslimat sistemi.</p>
+  </div>
+
+  <div class="project-card">
+    <h3>Sea Fresh Market</h3>
+    <p>Kurumsal restoran çözümleri.</p>
+  </div>
+
+</section>
+
+<footer>
+  <p>© 2026 Yahiz Global</p>
+</footer>
+
+</body>
+</html>
+```
+
+---
+
+# contact.html
+
+```html
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>İletişim</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="logo">Yahiz Global</div>
+    <ul>
+      <li><a href="index.html">Ana Sayfa</a></li>
+      <li><a href="about.html">Hakkımızda</a></li>
+      <li><a href="services.html">Hizmetler</a></li>
+      <li><a href="projects.html">Projeler</a></li>
+      <li><a href="contact.html">İletişim</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="page-hero">
+  <h1>İletişim</h1>
+</section>
+
+<section class="content">
+
+  <div class="contact-box">
+    <h2>Instagram</h2>
+    <p>@Yahiz_06</p>
+  </div>
+
+  <div class="contact-box">
+    <h2>E-Posta</h2>
+    <p>info@yahizglobal.com</p>
+  </div>
+
+</section>
+
+<footer>
+  <p>© 2026 Yahiz Global</p>
+</footer>
+
+</body>
+</html>
+```
+
+---
+
+# style.css
+
+```css
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:#050b18;
+  color:white;
+  overflow-x:hidden;
+}
+
+header{
+  position:fixed;
+  width:100%;
+  top:0;
+  z-index:1000;
+  background:rgba(0,0,0,0.5);
+  backdrop-filter:blur(10px);
+}
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 10%;
+}
+
+.logo{
+  font-size:28px;
+  font-weight:bold;
+  color:#4da6ff;
+}
+
+nav ul{
+  display:flex;
+  list-style:none;
+}
+
+nav ul li{
+  margin-left:20px;
+}
+
+nav ul li a{
+  color:white;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+nav ul li a:hover{
+  color:#4da6ff;
+}
+
+.hero{
+  height:100vh;
+  background:url('https://images.unsplash.com/photo-1544551763-46a013bb70d5?q=80&w=2070') center/cover;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  position:relative;
+  text-align:center;
+}
+
+.overlay{
+  position:absolute;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.6);
+}
+
+.hero-content{
+  position:relative;
+  z-index:2;
+  animation:fadeUp 2s;
+}
+
+.hero h1{
+  font-size:60px;
+  margin-bottom:20px;
+}
+
+.hero p{
+  font-size:22px;
+  margin-bottom:30px;
+}
+
+.btn{
+  padding:15px 35px;
+  background:#4da6ff;
+  color:white;
+  text-decoration:none;
+  border-radius:50px;
+  transition:0.3s;
+}
+
+.btn:hover{
+  background:white;
+  color:black;
+}
+
+.stats{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  padding:100px 10%;
+  flex-wrap:wrap;
+}
+
+.card{
+  background:#0d1b33;
+  padding:40px;
+  border-radius:20px;
+  width:250px;
+  text-align:center;
+  transition:0.4s;
+  box-shadow:0 0 20px rgba(0,140,255,0.2);
+}
+
+.card:hover{
+  transform:translateY(-10px);
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:30px;
+  padding:80px 10%;
+}
+
+.service-box,
+.project-card,
+.contact-box{
+  background:#0d1b33;
+  padding:40px;
+  border-radius:20px;
+  transition:0.4s;
+}
+
+.service-box:hover,
+.project-card:hover,
+.contact-box:hover{
+  transform:scale(1.05);
+}
+
+.page-hero{
+  padding-top:160px;
+  text-align:center;
+}
+
+.page-hero h1{
+  font-size:50px;
+}
+
+.content{
+  padding:80px 10%;
+  line-height:1.8;
+  font-size:18px;
+}
+
+footer{
+  text-align:center;
+  padding:40px;
+  background:black;
+}
+
+.loader{
+  position:fixed;
+  width:100%;
+  height:100%;
+  background:#050b18;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  z-index:9999;
+  animation:loaderFade 2s forwards;
+}
+
+.loader h1{
+  color:#4da6ff;
+  font-size:50px;
+}
+
+@keyframes loaderFade{
+  0%{opacity:1;}
+  80%{opacity:1;}
+  100%{opacity:0; visibility:hidden;}
+}
+
+@keyframes fadeUp{
+  from{
+    opacity:0;
+    transform:translateY(50px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+@media(max-width:768px){
+
+nav{
+  flex-direction:column;
+}
+
+.hero h1{
+  font-size:38px;
+}
+
+.hero p{
+  font-size:18px;
+}
+
+}
+```
+
+---
+
+# script.js
+
+```javascript
+console.log("Yahiz Global aktif.");
+
+window.addEventListener("scroll", () => {
+  document.querySelector("header").style.background = "rgba(0,0,0,0.8)";
+});
+```
+
+---
+
+# README.txt
+
+```txt
+KURULUM:
+
+1- Yeni klasör aç.
+2- İçine tüm dosyaları koy.
+3- GitHub'a yükle.
+4- Settings > Pages kısmına gir.
+5- Deploy from branch seç.
+6- Main branch seç.
+7- Site açılır.
+
+BİTTİ.
+```
